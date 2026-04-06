@@ -1,0 +1,72 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+2
+km
+1
+1
+11
+preciolitro
+1
+1
+11
+preciopeaje
+1
+1
+4
+1
+56
+'programa para saber el valor de los gastos para viajar'
+6
+3
+6
+litros
+9
+(km*2)/13
+16
+costoCombustible
+20
+litros * precioLitro
+11
+costoPeajes
+16
+ 4 * precioPeaje
+4
+1
+36
+'ingrese el numero de km a recorrer'
+5
+1
+2
+km
+7
+0
+1
+8
+km > 400
+4
+1
+16
+'no costoDemora'
+13
+4
+1
+13
+'costoDemora'
+13
+6
+1
+5
+total
+44
+costoCombustible + costoPeajes + costoDemora
+4
+1
+21
+'su total sera total'
+1

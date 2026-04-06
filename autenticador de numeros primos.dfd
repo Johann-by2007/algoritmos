@@ -1,0 +1,78 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+43
+'autenticador de numeros si es primos o no'
+4
+1
+35
+'ingresa el numero para autenticar'
+5
+1
+1
+N
+6
+1
+4
+Ndiv
+1
+0
+7
+0
+1
+3
+N=1
+8
+1
+4
+cont
+1
+1
+1
+1
+1
+N
+1
+1
+1
+7
+0
+1
+13
+N mod cont =0
+13
+6
+1
+4
+Ndiv
+6
+Ndiv+1
+13
+10
+7
+0
+1
+6
+Ndiv>2
+4
+1
+13
+n, 'es primo'
+13
+4
+1
+16
+n, 'no es primo'
+13
+13
+4
+1
+16
+'1  no es primo'
+13
+1
